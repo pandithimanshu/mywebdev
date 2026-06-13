@@ -1,0 +1,25 @@
+:root{
+
+    margin: 0;
+    padding: 0;
+}
+
+
+nav{
+
+    display: flex;
+
+}
+
+#logo{
+
+    width: 300px;
+    
+}
+
+#button{
+
+    display: flex;
+    
+}
+

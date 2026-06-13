@@ -1,0 +1,260 @@
+@import url("https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  margin: 0px;
+  padding: 0px;
+} 
+
+.full {
+   /* height: 1900px;  */
+  width: 100vw; 
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.85)),
+    url(../media/background.jpg);
+  background-position: center center;
+
+  /* background-repeat: no-repeat; */
+  /* background-size: max(1400px, 100vw); */
+  background-size: max(100vw,1400px);
+  background-repeat: no-repeat;
+  overflow: hidden;
+  position: relative;
+}
+nav {
+  display: flex;
+  /* background-color: black; */
+  margin: auto;
+  padding-top: 0.8vh;
+  width: 85vw;
+  height: 11vh;
+  /* background-color: orange; */
+  align-items: center;
+  /* background-color: pink; */
+  
+
+  justify-content: space-between;
+  /* box-shadow: inset 0 10px 15px -5px rgba(0, 0, 0, 0.8);  */
+  /* background-color: linear-gradient(
+          180deg,
+          rgba(0, 0, 0, 0.8) 0%,
+          rgba(0, 0, 0, 0.7889) 8.333%,
+          rgba(0, 0, 0, 0.7556) 16.67%,
+          rgba(0, 0, 0, 0.7) 25%,
+          rgba(0, 0, 0, 0.6222) 33.33%,
+          rgba(0, 0, 0, 0.5222) 41.67%,
+          rgba(0, 0, 0, 0.4) 50%,
+          rgba(0, 0, 0, 0.2778) 58.33%,
+          rgba(0, 0, 0, 0.1778) 66.67%,
+          rgba(0, 0, 0, 0.1) 75%,
+          rgba(0, 0, 0, 0.04444) 83.33%,
+          rgba(0, 0, 0, 0.01111) 91.67%,
+          rgba(0, 0, 0, 0) 100%
+        ); */
+  position: relative;
+  /* left: 8vw;
+  right: 8vw; */
+  /* background-position: center; */
+  /* background-image: url(../media/background.jpg); */
+  z-index: 10;
+}
+
+#navbg {
+  width: 100vw;
+  height: 11vh;
+  /* margin: 0; */
+  position: absolute;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0));
+}
+svg {
+  fill: red;
+  height: 7vh;
+  /* margin-left: 200px; */
+  position: relative;
+  /* z-index: 10; */
+}
+
+.nav_end {
+  display: flex; /*need to align the svg logo on top of these two buttons when widht decreses */
+  /* margin-left: auto; */
+  /* margin-right: 200px; */
+  width: auto;
+
+  justify-content: space-around;
+  align-items: center;
+  /* z-index: 11; */
+}
+
+#LSelect {
+  background-color: rgba(0, 0, 0, 0.45);
+  color: white;
+  border-radius: 12px;
+  border: 2px solid rgb(88, 83, 83);
+  height: 100px;
+  width: 310px;
+  font-size: 45px;
+  font-weight: 510;
+  text-align: center;
+  text-indent: 25%;
+}
+#LSelect:focus {
+  outline: 6px solid white;
+  outline-offset: 7px;
+}
+
+.nav_end > span {
+  position: absolute;
+  font-size: 30px;
+  /* background-color: orange; */
+  transform: translateX(-245px);
+  pointer-events: none;
+  z-index: 10;
+  color: white;
+  font-weight: 510;
+}
+
+select option {
+  background-color: white;
+  color: black;
+}
+
+button {
+  border-radius: 12px;
+  font-size: large;
+  height: 100px;
+  width: 250px;
+  font-size: 45px;
+  font-weight: 510;
+  border: 0px;
+
+  background-color: rgb(223, 65, 65);
+  /* fill: red; */
+  color: white;
+  /* width: 120px;
+        height: 50px; */
+  margin-left: 1vw;
+  /* border: 1px solid black; */
+}
+
+button:hover {
+  background-color: brown;
+}
+p {
+  color: white;
+  background-color: rgba(0, 0, 0, 0.018);
+}
+
+main {
+  display: flex;
+  /* justify-content: center; */
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* justify-content: space-around; */
+  /* align-items: center; */
+  min-height: 80vh;
+  width: auto;
+  position: relative;
+  top: 30px;
+  /* bottom:10px; */
+}
+
+.mainTXT {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.mainTXT p:nth-of-type(1) {
+  margin-top: 20px;
+  text-align: center;
+  /* background-color: orange; */
+  width: 45vw;
+  font-size: clamp(40px, 8vw, 130px);
+  line-height: 1.2;
+  font-weight: bolder;
+  font-family: "Martel Sans", "sans-serif";
+}
+
+.mainTXT p:nth-of-type(2) {
+  font-style: normal;
+  font-size: clamp(15px, 4vw, 50px);
+  margin-top: 9px;
+
+  font-family: "Poppins", "sans-serif";
+}
+
+.mainTXT p:nth-of-type(3) {
+  margin-top: min(90px, 4vw);
+  font-size: clamp(12px, 3.5vw, 40px);
+  text-align: center;
+  line-height: clamp(1, 2.2vw, 65px);
+  font-family: "Martel Sans";
+}
+
+#email {
+  margin-top: 30px;
+  border: 2px solid rgb(97, 92, 92);
+
+  width: 28vw;
+  height: 150px;
+  border-radius: 13px;
+  color: rgb(241, 240, 240);
+  opacity: 1;
+  text-indent: 4%;
+  font-size: 70px;
+  font-weight: 520;
+
+  background-color: rgba(21, 20, 20, 0.7);
+}
+
+#started_btn {
+  margin-top: 36px;
+  background-color: red;
+  width: 500px;
+  height: 148px;
+  margin-left: 15px;
+  border-radius: 10px;
+  border-width: 0px;
+  font-size: 70px;
+  font-weight: 520;
+  color: white;
+}
+
+#started_btn:hover {
+  background-color: brown;
+}
+
+.email_sec {
+  display: flex;
+  /* align-self: flex-start;
+        margin-left: 30vw; */
+  width: auto;
+  justify-content: flex-start;
+}
+
+
+#bottom_part {
+  background-color: black;
+  height: 500px;
+  width: 100vw;
+  position: relative;
+}
+
+#roundline {
+  width: 100vw;
+  height: 100px;
+  /* Apply a thick top border to serve as your line */
+  border-top: 13px solid #d81010;
+  /* Warp the top border into an arch (Horizontal radius / Vertical radius) */
+  border-radius: 50% / 100% 100% 0 0;
+  margin: 15px auto;
+  background-color: none;
+  position: absolute;
+  bottom: 1px;
+  color: red;
+  
+
+ 
+
+}
